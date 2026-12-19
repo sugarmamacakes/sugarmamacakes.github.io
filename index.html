@@ -94,6 +94,11 @@
   .mamas p{font-size:15px;opacity:.88;margin-bottom:16px;max-width:480px}
   .mamas .sig{font-family:var(--serif);font-style:italic;font-size:26px;color:var(--straw)}
 
+  .mamas-photo{margin:0;position:relative}
+  .mamas-photo img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 25%;border-radius:28px;box-shadow:0 20px 50px rgba(92,20,20,.15)}
+  .mamas-photo figcaption{position:absolute;left:18px;bottom:18px;background:var(--cream);padding:8px 14px;border-radius:999px}
+  .mamas strong{font-weight:600}
+
   /* contact */
   #contact{background:var(--icing)}
   .contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:40px}
@@ -185,12 +190,18 @@
 
   <section id="mamas" class="mamas">
     <div class="wrap">
-      <img src="img/mamas.png" alt="Illustrations of Thalia and Marcela">
+      <figure class="mamas-photo">
+        <img src="img/mamas-photo.jpg" alt="Thalia and Marcela, the founders of Sugar Mama" loading="lazy">
+        <figcaption class="mono">[ thalia &amp; marcela ]</figcaption>
+      </figure>
       <div>
         <span class="eyebrow">[ meet the mamas ]</span>
-        <h2>two friends, <span class="serif">one sweet tooth</span></h2>
-        <p>We're Thalia and Marcela. We bake the treats we love most and share them with Sydney, one box at a time.</p>
-        <p>Every order is made by us, by hand, in small batches, so it tastes like it came from a friend's kitchen.</p>
+        <h2>two partners, <span class="serif">one sweet tooth</span></h2>
+        <p>We're Thalia and Marcela, the two mamas behind Sugar Mama. We're both from Brazil and Sydney is home: Marcela has been here for 16 years, Thalia for 4.</p>
+        <p>We met in a client's home, where Thalia was cleaning and Marcela was cooking, and soon found out we shared a dream. Marcela wanted a bakery of her own, full of her cakes and savoury bites. Thalia, a true coffee lover, kept picturing a little coffee van by the beach. So we put the two dreams together, and Sugar Mama Cafe was born.</p>
+        <p><strong>Marcela</strong> is our head chef, with more than ten years in the food industry. Every recipe, every brigadeiro and every cake that leaves our kitchen starts with her.</p>
+        <p><strong>Thalia</strong> runs the business side. She already owns a cleaning company and studied business administration and people management, so every order is organised, on time and handled with care.</p>
+        <p><strong>Next up:</strong> our very own place. A cosy spot with great coffee, warm and personal service, and deliveries too. Stay tuned.</p>
         <p class="sig">— Thalia &amp; Marcela</p>
       </div>
     </div>
